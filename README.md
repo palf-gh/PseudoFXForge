@@ -165,6 +165,8 @@ AEはプロパティ追加時に既存のプロパティ参照を無効にする
 
 `min <= sliderMin <= sliderMax <= max` を満たし、`default` を有効範囲内にします。
 
+`unit: 'pixels'` は画像のピクセル値として表示する設定です。空間的な距離をピクセル単位で表す設定ではありません。表示値はAfter Effectsのプロジェクトの色深度（bits per channel）の影響を受けるため、異なる色深度のプロジェクト間で数値を比較するときは注意してください。
+
 #### 定義全体の制約
 
 未知の属性・型、重複ID、不正な値はエラーになります。名前と項目名には制御文字を含められず、数値は有限値に限ります。数値間の大小関係、UTF-8のバイト数、IDの重複、階層の深さは実行時にも検証します。
@@ -378,6 +380,8 @@ The type and initial value of `default` depend on the control type. Label and Gr
 | `unit` | String | `none` | `none`, `percent`, or `pixels` |
 
 Require `min <= sliderMin <= sliderMax <= max` and an initial `default` within the effective bounds.
+
+`unit: 'pixels'` displays the value as an image pixel value; it does not specify a spatial distance in pixels. The displayed value is affected by the After Effects project colour depth (bits per channel), so take care when comparing numbers across projects with different colour depths.
 
 #### Definition constraints
 
